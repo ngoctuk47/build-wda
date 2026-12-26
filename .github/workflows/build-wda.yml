@@ -5,7 +5,7 @@ on:
 
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     steps:
       - name: Clone Appium WebDriverAgent
         run: git clone --depth 1 https://github.com/appium/WebDriverAgent.git
